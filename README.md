@@ -52,6 +52,18 @@ It is designed as a compact, hands-on demonstration of a log-analysis workflow�
 
 > The included example records use synthetic data and documentation-only IP ranges. Do not upload confidential, personal, or production security logs to this public demonstration.
 
+## 🖼️ Dashboard screenshots
+
+Explore the main NIGHTWATCH analyst views below.
+
+| SOC Overview | Security Event Monitor |
+|---|---|
+| ![NIGHTWATCH SOC Overview](assets/overview.png) | ![NIGHTWATCH Security Event Monitor](assets/security-events.png) |
+
+| Threat Detection Engine | Incident Investigation |
+|---|---|
+| ![NIGHTWATCH Threat Detection](assets/threat-detection.png) | ![NIGHTWATCH Incident Investigation](assets/investigation.png) |
+
 ## 🖥️ Application walkthrough
 
 The application is organized around four analyst views:
